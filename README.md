@@ -6,7 +6,6 @@ Java와 Spring Boot로 백엔드를 개발합니다. 정적 분석 도구와 런
 
 - [**EatTable**](https://github.com/psh3253/EatTable) — 음식점 예약 백엔드. CQRS와 Transaction Outbox로 예약 명령과 조회를 분리하고, Redis 분산 락으로 동시 예약 충돌에 대응했습니다.
 - [**HonJaRang**](https://github.com/psh3253/HonJaRang) — SSAFY 6인 팀 프로젝트. 백엔드 파트장으로 WebSocket·RabbitMQ 기반 채팅을 구현하고, Jenkins와 Kubernetes로 빌드·배포 흐름을 구성했습니다.
-- [**GoStudy**](https://github.com/psh3253/GoStudy_BE) — 스터디 모집과 가입 기능을 제공하는 Spring Boot 백엔드입니다.
 
 ## 주로 사용한 기술
 
