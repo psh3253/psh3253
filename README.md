@@ -1,38 +1,18 @@
-# 소개
-복잡한 로직과 대규모 데이터를 처리하는 과정에서 발생하는 문제를 분석하고 구조적으로 해결하는 백엔드 개발자입니다.
+# 박세훈 · 백엔드 개발자
 
-정적 분석 및 커버리지 엔진 개발 경험을 바탕으로 복잡한 코드 구조와 빌드 시스템을 다뤄왔으며, MongoDB 기반 데이터 처리 구조 개선과 API 성능 최적화를 통해 실제 시스템의 성능과 안정성을 개선한 경험이 있습니다.
+Java와 Spring Boot로 백엔드를 개발합니다. 슈어소프트테크에서는 정적 분석 도구와 런타임 코드 커버리지 측정 도구를 개발하며, 반복 DB 조회와 대용량 데이터 저장 문제를 개선했습니다. 변경 전후의 동작을 비교하는 PR 검증도 자동화했습니다.
 
-문제의 근본 원인을 파악하고 구조적인 개선을 통해 해결하는 방식을 지향하며, 새로운 기술을 빠르게 학습하고 이를 실제 시스템에 적용하여 지속적으로 품질을 개선하는 개발자가 되고자 합니다.
+## 프로젝트
 
+- [**EatTable**](https://github.com/psh3253/EatTable) — 음식점 예약 백엔드. CQRS와 Transaction Outbox로 예약 명령과 조회를 분리하고, Redis 분산 락으로 동시 예약 충돌에 대응했습니다.
+- [**HonJaRang**](https://github.com/psh3253/HonJaRang) — SSAFY 6인 팀 프로젝트. 백엔드 파트장으로 WebSocket·RabbitMQ 기반 채팅을 구현하고, Jenkins와 Kubernetes로 빌드·배포 흐름을 구성했습니다.
+- [**GoStudy**](https://github.com/psh3253/GoStudy_BE) — 스터디 모집과 가입 기능을 제공하는 Spring Boot 백엔드입니다.
 
-### 알고리즘
-#### Solved.ac 프로필
-[![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=psh6464)](https://solved.ac/psh6464/)
+## 주로 사용한 기술
 
-### 언어
+- **언어** · Java, Kotlin
+- **백엔드** · Spring Boot, Spring Data JPA, Spring Security, JUnit
+- **데이터·메시징** · MongoDB, MySQL, Redis, Kafka, RabbitMQ
+- **빌드·배포** · Gradle, Docker, Jenkins, Kubernetes
 
-`Java` `JavaScript` `Html`
-
-### DB
-
-`MySQL` `MongoDB` `Redis` `MariaDB` `SQLite`
-
-### **백엔드 & 프레임워크**
-
-`Spring Boot` `Spring Data JPA` `Spring Security` `MyBatis` `JUnit` `WebSocket` `RabbitMQ` `Kafka`
-
-### **프론트엔드**
-
-`React` `Vue`
-
-### **DevOps & 빌드 도구**
-
-`Gradle` `Docker` `Jenkins` `Kubernetes` `GitHub` `GitLab`
-
-### **클라우드 & 기타**
-
-`AWS S3` `AWS EC2` `AWS RDS` `AWS SES` `Firebase`
-
-### Github's Status
-![psh3253's GitHub stats](https://github-readme-stats.vercel.app/api?username=psh3253&show_icons=true&theme=tokyonight)  
+[LinkedIn](https://www.linkedin.com/in/%EC%84%B8%ED%9B%88-%EB%B0%95-7481212a8/) · [Solved.ac](https://solved.ac/psh6464/)
